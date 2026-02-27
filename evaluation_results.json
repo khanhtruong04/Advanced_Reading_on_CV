@@ -1,0 +1,23 @@
+{
+  "mAP": 0.7415,
+  "per_class": {
+    "elbow positive": {
+      "ap": 0.8070
+    },
+    "fingers positive": {
+      "ap": 0.7214
+    },
+    "forearm fracture": {
+      "ap": 0.6827
+    },
+    "humerus": {
+      "ap": 0.7416
+    },
+    "shoulder fracture": {
+      "ap": 0.8453
+    },
+    "wrist positive": {
+      "ap": 0.6508
+    }
+  }
+}

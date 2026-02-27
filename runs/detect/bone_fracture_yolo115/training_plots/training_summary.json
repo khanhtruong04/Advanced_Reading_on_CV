@@ -1,0 +1,47 @@
+{
+  "total_epochs": 50,
+  "final_metrics": {
+    "metrics/mAP50(B)": {
+      "final": 0.2403,
+      "max": 0.26884,
+      "min": 0.00487,
+      "mean": 0.19543500000000003
+    },
+    "metrics/mAP50-95(B)": {
+      "final": 0.08529,
+      "max": 0.09489,
+      "min": 0.00104,
+      "mean": 0.0637286
+    },
+    "metrics/precision(B)": {
+      "final": 0.31824,
+      "max": 0.82462,
+      "min": 0.00212,
+      "mean": 0.31127379999999993
+    },
+    "metrics/recall(B)": {
+      "final": 0.29064,
+      "max": 0.35727,
+      "min": 0.0695,
+      "mean": 0.2524392
+    },
+    "train/box_loss": {
+      "final": 1.61915,
+      "max": 2.6209,
+      "min": 1.61915,
+      "mean": 1.9832177999999998
+    },
+    "train/cls_loss": {
+      "final": 1.47674,
+      "max": 4.50987,
+      "min": 1.47674,
+      "mean": 2.4747292
+    },
+    "train/dfl_loss": {
+      "final": 1.70445,
+      "max": 2.43387,
+      "min": 1.70445,
+      "mean": 1.9338003999999998
+    }
+  }
+}
